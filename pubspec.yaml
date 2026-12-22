@@ -38,7 +38,7 @@ dependencies:
   google_maps_flutter: ^2.6.1
   geolocator: ^11.0.0
   flutter_polyline_points: ^2.0.1
-  geocoding: ^3.0.0
+  geocoding: 5.1.0
 
   # Real-time
   web_socket_channel: ^3.0.3
